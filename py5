@@ -1,0 +1,11 @@
+n=input("Enter a string:")
+n=n.lower()
+count=0
+s=0
+for i in n :
+    if i=='a' or i=='e' or i=='i' or i=='o' or i=='u':
+        count+=1
+    else:
+        s+=1
+print("vowel count",count)
+print("consonent",s)  

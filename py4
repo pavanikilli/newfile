@@ -1,0 +1,6 @@
+x=input("Enter a string:")
+result=""
+for i in x:
+    if i  not in  result:
+        result+=i
+print(result)
